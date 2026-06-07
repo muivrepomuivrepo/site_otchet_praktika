@@ -1,0 +1,94 @@
+html[data-theme="accessible"] {
+    --green: #000000;
+    --green-dark: #000000;
+    --green-light: #ffffff;
+    --accent: #ffea00;
+    --text: #000000;
+    --muted: #000000;
+    --background: #ffffff;
+    --white: #ffffff;
+    --border: #000000;
+    --shadow: none;
+    font-family: Arial, sans-serif;
+    font-size: 125%;
+    line-height: 1.75;
+}
+
+html[data-theme="accessible"] body,
+html[data-theme="accessible"] .section.alt,
+html[data-theme="accessible"] .card,
+html[data-theme="accessible"] input,
+html[data-theme="accessible"] textarea,
+html[data-theme="accessible"] select {
+    background: #ffffff;
+    color: #000000;
+}
+
+html[data-theme="accessible"] .hero,
+html[data-theme="accessible"] .page-header {
+    background: #000000;
+    color: #ffffff;
+}
+
+html[data-theme="accessible"] .site-header,
+html[data-theme="accessible"] .card,
+html[data-theme="accessible"] .data-table,
+html[data-theme="accessible"] input,
+html[data-theme="accessible"] textarea,
+html[data-theme="accessible"] select {
+    border-color: #000000;
+}
+
+html[data-theme="accessible"] a {
+    color: #0000cc;
+    text-decoration: underline;
+}
+
+html[data-theme="accessible"] .main-nav a,
+html[data-theme="accessible"] .topbar a,
+html[data-theme="accessible"] .site-footer a,
+html[data-theme="accessible"] .text-button {
+    color: #ffffff;
+}
+
+html[data-theme="accessible"] .main-nav a:hover,
+html[data-theme="accessible"] .main-nav a.active {
+    background: #ffea00;
+    color: #000000;
+}
+
+html[data-theme="accessible"] .brand small,
+html[data-theme="accessible"] .header-contact span,
+html[data-theme="accessible"] .card p,
+html[data-theme="accessible"] .section-heading p,
+html[data-theme="accessible"] .article-meta,
+html[data-theme="accessible"] .muted {
+    color: #000000;
+}
+
+html[data-theme="accessible"] .btn-primary {
+    border-color: #000000;
+    background: #ffea00;
+    color: #000000;
+}
+
+html[data-theme="accessible"] .btn-secondary {
+    border-color: #000000;
+    background: #ffffff;
+    color: #000000;
+}
+
+html[data-theme="accessible"] *:focus {
+    outline: 4px solid #ff0000 !important;
+    outline-offset: 3px;
+}
+
+html[data-theme="accessible"] img {
+    filter: grayscale(100%);
+}
+
+html[data-theme="accessible"] .role-badge {
+    border: 2px solid #000000;
+    background: #ffffff;
+    color: #000000;
+}

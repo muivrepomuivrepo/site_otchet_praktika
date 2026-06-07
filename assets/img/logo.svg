@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Символ лесного хозяйства">
+  <circle cx="32" cy="32" r="30" fill="#eaf4ec"/>
+  <path d="M32 8 18 28h8L15 43h13v12h8V43h13L38 28h8L32 8Z" fill="#17643a"/>
+  <path d="M11 49c10-4 16-1 21 2 6 3 12 4 21-1" fill="none" stroke="#7aa64b" stroke-width="3" stroke-linecap="round"/>
+</svg>
